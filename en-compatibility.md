@@ -1,5 +1,7 @@
 # Compatibility
 
+[Index](en-index) · [Português](pt-compatibilidade)
+
 ## Official declaration
 
 | Field | Value |

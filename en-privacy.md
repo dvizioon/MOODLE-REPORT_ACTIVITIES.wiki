@@ -1,5 +1,7 @@
 # Privacy
 
+[Index](en-index) · [Português](pt-privacidade)
+
 ## Statement
 
 The plugin uses a null privacy provider.

@@ -1,5 +1,7 @@
 # Grade fields
 
+[Index](en-index) · [Português](pt-campos)
+
 ## Activity and gradebook relationship
 
 | Field | Description | Origin |

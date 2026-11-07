@@ -1,5 +1,7 @@
 # Campos de nota
 
+[Índice](pt-index) · [English](en-fields)
+
 ## Relação entre atividade e caderno de notas
 
 | Campo | Descrição | Origem |

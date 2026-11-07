@@ -1,5 +1,7 @@
 # Compatibilidade
 
+[Índice](pt-index) · [English](en-compatibility)
+
 ## Declaração oficial
 
 | Campo | Valor |
